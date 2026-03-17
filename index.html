@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let numgatti = 51;
+        let numgattifila = 8;
+
+        let file = Math.floor(numgatti / numgattifila);
+
+        console.log('Ci sono ' + file + ' file di gatti.');
+
+        let gattiRimanenti = numgatti % numgattifila;
+        console.log('Ci sono ' + gattiRimanenti + ' gatti rimanenti.');
+
+        let nuovafila = numgattifila - gattiRimanenti;
+        console.log('Mancano ' + nuovafila + ' gatti per completare una nuova fila.');
+    </script>
+</body>
+</html>
